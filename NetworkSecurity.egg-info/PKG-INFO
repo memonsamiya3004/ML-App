@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: NetworkSecurity
+Version: 0.0.1
+Author: Samiya Memon
+Author-email: samiyamemon406@gmail.com
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: tensorflow
+Requires-Dist: keras
+Requires-Dist: spacy
+Requires-Dist: nltk
+Requires-Dist: streamlit
+Requires-Dist: scikit-learn
+Requires-Dist: python.dotenv
+Requires-Dist: pymongo
+Requires-Dist: dill
+Requires-Dist: pyaml
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: python-multipart
+Requires-Dist: certifi
+Requires-Dist: mlflow
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
